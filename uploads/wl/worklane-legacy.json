@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.11.2-legacy",
+  "versionCode": 17,
+  "versionName": "2.0.0-legacy",
   "apk": "worklane-legacy.apk",
-  "sha256": "c6fc67852c31e21c0867eaaeba13a768155c9b163c83f648062f1efee6827a13",
-  "size": 3682799,
-  "notes": "v1.11.2: clean Nepali author names ('Amar Neupane. The' -> 'Amar Neupane')",
-  "publishedAt": "2026-10-04T16:32:35Z"
+  "sha256": "9ac19cbc1e56c6e4c53d40487a80cd7f0b218e73d77434929ae7d615f7a0ff70",
+  "size": 10004680,
+  "notes": "v2.0.0: redesign, book page, stats, widgets, automation, read-along sync, Android Auto",
+  "publishedAt": "2026-11-05T03:33:01Z"
 }

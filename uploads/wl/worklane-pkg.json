@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.11.2",
-  "apk": "worklane-pkg-16.apk",
-  "sha256": "100b4054d2d2cae02b52b8b5b34d72051943cde4af36092fdbda435badd53ba7",
-  "size": 3516615,
-  "notes": "v1.11.2: clean Nepali author names ('Amar Neupane. The' -> 'Amar Neupane')",
-  "publishedAt": "2026-10-04T16:32:35Z"
+  "versionCode": 17,
+  "versionName": "2.0.0",
+  "apk": "worklane-pkg-17.apk",
+  "sha256": "0a603f84fd9783fba70462ec42a9086fb538c40dcb349b01bdb232b3522d4ef6",
+  "size": 21350847,
+  "notes": "v2.0.0: redesign, book page, stats, widgets, automation, read-along sync, Android Auto",
+  "publishedAt": "2026-11-05T03:33:01Z"
 }
