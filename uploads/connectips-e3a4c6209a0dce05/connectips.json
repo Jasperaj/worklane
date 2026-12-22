@@ -1,0 +1,9 @@
+{
+  "versionCode": 26,
+  "versionName": "0.4.1",
+  "apk": "connectips-26.apk",
+  "sha256": "3d8ce988567cde405ee4f0a04d74c4ab1d3430a1bc9b3951afb48332fc7f1f3d",
+  "size": 22442819,
+  "notes": "Keeps ConnectIPS logged in between screens, Logout, Reject (unverified endpoint), Telegram PDF delivery, in-app updates",
+  "publishedAt": "2026-12-22T20:49:12Z"
+}
