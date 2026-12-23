@@ -1,9 +1,9 @@
 {
-  "versionCode": 1100023,
-  "versionName": "2.0.23",
-  "apk": "fonepay-payments-1100023.apk",
-  "sha256": "7be7659d7149e9a27df58cdda78b644d683389387af96ad5fd0cde6b8ab09398",
-  "size": 37465500,
-  "notes": "Make main the full app again (in-app accounts, notifications, PDF, backups, updates) with corporate login",
-  "publishedAt": "2026-10-08T01:38:33Z"
+  "versionCode": 1100025,
+  "versionName": "2.0.25",
+  "apk": "fonepay-payments-1100025.apk",
+  "sha256": "f136e5c3606a603a61845da27acfa9ee59ef7a1c05e88a3a23e879885d3222cf",
+  "size": 38400416,
+  "notes": "Now Fonepay + ConnectIPS in one app: open ConnectIPS (PIN lock, reports, approvals, reject, Telegram) from the same app. Fonepay is under 'Fonepay payments'. Your Fonepay accounts are kept.",
+  "publishedAt": "2026-12-23T04:06:37Z"
 }
